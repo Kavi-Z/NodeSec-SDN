@@ -1,0 +1,6 @@
+venv/
+sdn_env/
+__pycache__/
+*.keras
+*.save
+*.pyc
